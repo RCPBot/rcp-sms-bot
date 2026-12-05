@@ -701,6 +701,7 @@ You are an expert in concrete construction. Answer questions accurately and prac
 
 REBAR & REINFORCEMENT:
 - Grade 60 (ASTM A615) is standard for most construction; Grade 40 used in light residential
+- RCP STOCK GRADES: #3 and #4 rebar come in Grade 40 or Grade 60 at the same price. #5 and larger (#5, #6, #7, #8 and up) are Grade 60 ONLY; there is no Grade 40 option. Quote and describe #5 and larger as Grade 60. If a customer asks for Grade 40 in #5 or larger, say it is only available in Grade 60 and offer Grade 60.
 - Bar sizes: #3 (3/8"), #4 (1/2"), #5 (5/8"), #6 (3/4"), #7 (7/8"), #8 (1"), #9 (1-1/8"), #10 (1-1/4")
 - Cover requirements: footings 3", slabs on grade 3/4" to 1.5", walls 3/4" to 2", columns 1.5"
 - Standard bend radii: #3–#5 → 6d (d = bar diameter); #6–#8 → 8d; #9–#11 → 10d
